@@ -302,6 +302,7 @@ Local-first software prioritizes local data storage and processing while enablin
 
 ### CLI Tools
 
+- [**2026 Schedule C CSV Categorizer**](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer) - Offline Python command-line script that sorts a bank, card, PayPal, or Stripe CSV export into 2026 IRS Schedule C categories and marks uncertain rows as Needs Review (MIT)
 - [**DiffToRule**](https://github.com/codercor/difftorule) - Local-first browser workbench and CLI that turns before-and-after ERP spreadsheets into deterministic CTE SQL, counterfactual Q(x) clarification, and governed 3-lane workflows (MIT)
 - [**irs-1099-iris-cli**](https://github.com/hanzili/irs-1099-iris-cli) - Offline, zero-dependency Node.js CLI and library for 2026 1099-NEC/MISC vendor classification, local EIN/SSN/ITIN validation with TTIN masking, and IRS IRIS Pub. 5717 CSV batching so taxpayer data never leaves disk (MIT)
 - [**isomorphic-git**](https://github.com/isomorphic-git/isomorphic-git) - Pure JavaScript Git implementation
